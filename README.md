@@ -12,7 +12,6 @@ Módulo 1/          Fundamentos: variáveis, condicionais, laços, funções
   Exercício 3 … 5    Exercícios de fixação (o Exercício 2, com PDF, fica dentro de Exercício 3/)
 Módulo 2/          Arrays e métodos de array (map, reduce), validador de CPF
   Aula 2/            Código da aula e Exercício 1 (enunciado em PDF)
-Aulas/             Rascunhos antigos das Aulas 10 e 12 do Módulo 1
 ```
 
 ## Como executar
