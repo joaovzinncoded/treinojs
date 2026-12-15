@@ -1,5 +1,5 @@
-let variavel
-console.log(variavel)
+let variavel;
+console.log(variavel);
 
-let variavelNula = null
-console.log(variavelNula)
+let variavelNula = null;
+console.log(variavelNula);

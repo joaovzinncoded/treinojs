@@ -1,0 +1,14 @@
+# Dependências e configurações de ferramentas (repositório só com código-fonte)
+node_modules/
+package.json
+package-lock.json
+
+# Configurações locais de editor e plugins
+.vscode/
+.omc/
+.claude/
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store

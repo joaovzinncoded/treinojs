@@ -6,16 +6,13 @@
 //   ● Se x for menor que y, a mensagem será “y (exibir o valor de y) é
 //   maior que x (exibir o valor de x)!”.
 
-let x = 14
-let y = 2
+let x = 14;
+let y = 2;
 
-if (x > y)
-{
-    console.log(x + " é maior que " + y)
-} else if (x < y)
-{
-    console.log(x + " é menor que " + y)
-} else if (x === y)
-{
-    console.log(x + " e " + y + " são iguais")
+if (x > y) {
+  console.log(x + " é maior que " + y);
+} else if (x < y) {
+  console.log(x + " é menor que " + y);
+} else if (x === y) {
+  console.log(x + " e " + y + " são iguais");
 }

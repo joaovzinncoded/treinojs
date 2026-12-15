@@ -5,20 +5,19 @@
 //não, ela pede para você aguarda o atendimento na fila.”
 //Utilize o operador ternário para verificar essa condição.
 
-let idade = 74
+let idade = 74;
 
 if (idade >= 60) {
-    console.log("Aguarde na fila preferêncial...")
+  console.log("Aguarde na fila preferêncial...");
 } else {
-    console.log("Aguarde na fila...")
+  console.log("Aguarde na fila...");
 }
 
 //convertendo para operadores ternários
 
-idade = 65
+idade = 65;
 
-const mensagem = idade >= 60
- ? "Aguarde na fila preferêncial..."
- : "Aguarde na fila..."
+const mensagem =
+  idade >= 60 ? "Aguarde na fila preferêncial..." : "Aguarde na fila...";
 
- console.log(mensagem)
+console.log(mensagem);

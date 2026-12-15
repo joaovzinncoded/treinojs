@@ -1,12 +1,12 @@
 //function expression
 
 const exemplo = function () {
-    console.log("Olá")
-}
+  console.log("Olá");
+};
 
 const exemplo2 = () => {
-    console.log("Olá")
-}
+  console.log("Olá");
+};
 
-exemplo()
-exemplo2()
+exemplo();
+exemplo2();

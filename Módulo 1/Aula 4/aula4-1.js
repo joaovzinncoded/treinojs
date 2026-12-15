@@ -1,2 +1,2 @@
-aula4-1
-console.log (2 + 2)
+aula4 - 1;
+console.log(2 + 2);
